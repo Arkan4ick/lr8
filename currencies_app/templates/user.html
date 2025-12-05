@@ -1,0 +1,18 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>User</title></head><body>
+<h1>Пользователь {{ user.name }}</h1>
+<p>id: {{ user.id }}</p>
+<h2>Подписки:</h2>
+
+{% if subscriptions %}
+<ul>
+    {% for s in subscriptions %}
+      <li>{{ s }}
+        <a href="/unsubscribe?user={{ user.id }}&code={{ s }}">[Отписаться]</a>
+      </li>
+    {% endfor %}
+</ul>
+{% else %}
+<p>Нет подписок</p>
+{% endif %}
+</body></html>

@@ -1,0 +1,13 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>{{ myapp }}</title></head>
+<body>
+<h1>{{ myapp }}</h1>
+<p>Author: {{ author_name }} ({{ group }})</p>
+<ul>
+{% for item in navigation %}
+  <li><a href="{{ item.href }}">{{ item.caption }}</a></li>
+{% endfor %}
+</ul>
+</body>
+</html>

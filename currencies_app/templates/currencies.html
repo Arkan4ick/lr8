@@ -1,0 +1,11 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Currencies</title></head><body>
+<h1>Курсы валют</h1>
+<table border="1">
+<tr><th>CharCode</th><th>Name</th><th>Value</th><th>Nominal</th></tr>
+{% for c in currencies %}
+  <tr><td>{{ c.char_code }}</td><td>{{ c.name }}</td><td>{{ c.value }}</td><td>{{ c.nominal }}</td><td><a href="/subscribe?user=1&code={{ c.char_code }}">Подписаться</a></td></tr>
+{% endfor %}
+</table>
+<form method="get" action="/currencies"><button type="submit">Обновить</button></form>
+</body></html>

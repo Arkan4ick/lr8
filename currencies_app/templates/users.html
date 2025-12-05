@@ -1,0 +1,9 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Users</title></head><body>
+<h1>Пользователи</h1>
+<ul>
+{% for u in users %}
+  <li><a href="/user?id={{ u.id }}">{{ u.name }} (id={{ u.id }})</a></li>
+{% endfor %}
+</ul>
+</body></html>
